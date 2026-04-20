@@ -1,0 +1,76 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.player {
+  background: #1f2937;
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+h2 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Play Button */
+#playPauseBtn {
+  background: #22c55e;
+  border: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  color: white;
+  font-size: 20px;
+  margin: 15px 0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#playPauseBtn:hover {
+  background: #16a34a;
+}
+
+/* Control Buttons */
+.controls button {
+  background: #374151;
+  border: none;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.controls button:hover {
+  background: #4b5563;
+}
+
+/* Sliders */
+input[type="range"] {
+  width: 100%;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+/* File input */
+input[type="file"] {
+  margin-bottom: 10px;
+  color: white;
+}
+
+/* Time */
+#time {
+  font-size: 14px;
+  color: #d1d5db;
+}
